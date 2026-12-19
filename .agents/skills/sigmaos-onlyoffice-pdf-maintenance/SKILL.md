@@ -1,6 +1,6 @@
 ---
 name: sigmaos-onlyoffice-pdf-maintenance
-description: Maintain SigmaOS-onlyoffice-pdf (system): SigmaOS OnlyOffice — PDF component
+description: "Maintain SigmaOS-onlyoffice-pdf (system): SigmaOS OnlyOffice — PDF component"
 ---
 
 # SigmaOS-onlyoffice-pdf Maintenance & Parity Skill
