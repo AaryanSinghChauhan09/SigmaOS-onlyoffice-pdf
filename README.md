@@ -1,6 +1,6 @@
 # SigmaOS-onlyoffice-pdf
 
-- **Description:** SigmaOS OnlyOffice — PDF component
+- **Description:** OnlyOffice PDF library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** none detected
